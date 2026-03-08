@@ -5,6 +5,16 @@ app_description = "test"
 app_email = "mitalsapkale100@gmail.com"
 app_license = "mit"
 
+
+fixtures = [
+    {
+        "dt": "Client Script",
+        "filters": [["module", "=", "Demo Task"]]
+    }
+]
+
+
+
 # Apps
 # ------------------
 
