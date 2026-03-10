@@ -4,10 +4,10 @@
   "doctype": "Client Script",
   "dt": "Item",
   "enabled": 1,
-  "modified": "2026-03-08 21:22:13.708167",
+  "modified": "2026-03-08 22:16:43.429445",
   "module": "Demo Task",
   "name": "send Email Button",
-  "script": "frappe.ui.form.on('Item', {\n\trefresh(frm) {\n\t    frm.add_custom_button(__('Send Email'), function() {\n              frappe.call({\n                  method: 'your_app_name.api.send_sales_invoice_email',\n                  args: {\n                      item_code: frm.doc.item_code\n                  },\n                  callback: function(r) {\n                      if (!r.exc) {\n                          frappe.msgprint('Email sent successfully!');\n                      }\n                  }\n              });\n          }, __('Actions'));\n\t\t// your code here\n\t}\n})",
+  "script": "frappe.ui.form.on('Item', {\n\trefresh(frm) {\n\t    frm.add_custom_button(__('Send Email'), function() {\n              frappe.call({\n                  method: 'demo_task.api.send_sales_invoice_email',\n                  args: {\n                      item_code: frm.doc.item_code\n                  },\n                  callback: function(r) {\n                      if (!r.exc) {\n                          frappe.msgprint('Email sent successfully!');\n                      }\n                  }\n              });\n          }, __('Actions'));\n\t\t// your code here\n\t}\n})",
   "view": "Form"
  }
 ]
